@@ -1,0 +1,14 @@
+[
+  {
+    "patientEmail": "john.doe@patient.com",
+    "doctorEmail": "dr.house@hospital.com",
+    "appointmentDate": "2025-11-10",
+    "appointmentTime": "10:30:00",
+    "reason": "Routine checkup",
+    "status": "SCHEDULED"
+  }
+]
+
+
+
+

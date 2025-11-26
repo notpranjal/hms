@@ -1,0 +1,13 @@
+[
+  {
+    "patientEmail": "john.doe@patient.com",
+    "amount": 150.0,
+    "services": ["Consultation", "Blood Test"],
+    "billDate": "2025-11-06",
+    "paymentStatus": "PAID"
+  }
+]
+
+
+
+

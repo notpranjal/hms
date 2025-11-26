@@ -1,0 +1,21 @@
+# Server Configuration
+server.port=8080
+
+# MongoDB Configuration
+# Update this with your MongoDB connection string
+spring.data.mongodb.uri=mongodb://localhost:27017/hospital_management
+spring.data.mongodb.database=hospital_management
+
+# JWT Configuration
+# IMPORTANT: Generate a strong secret key for production (at least 32 characters)
+# You can generate one using: openssl rand -base64 32
+# The secret can be either base64-encoded or plain text (at least 32 characters recommended)
+jwt.secret=your-secret-key-here-change-in-production-use-a-long-random-string-at-least-32-characters
+jwt.expiration=86400000
+
+# CORS Configuration
+cors.allowed-origins=http://localhost:3000
+
+# Application Configuration
+spring.application.name=hospital-management-system
+

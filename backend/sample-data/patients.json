@@ -1,0 +1,22 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john.doe@patient.com",
+    "phone": "+1-555-1000",
+    "dateOfBirth": "1990-05-14",
+    "address": "123 Main St, Springfield",
+    "gender": "Male"
+  },
+  {
+    "name": "Jane Smith",
+    "email": "jane.smith@patient.com",
+    "phone": "+1-555-1001",
+    "dateOfBirth": "1988-03-22",
+    "address": "456 Oak Ave, Springfield",
+    "gender": "Female"
+  }
+]
+
+
+
+

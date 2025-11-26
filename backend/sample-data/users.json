@@ -1,0 +1,24 @@
+[
+  {
+    "email": "admin@hospital.com",
+    "password": "$2a$10$placeholderHashDoNotUsePlainPasswords",
+    "name": "System Admin",
+    "role": "ADMIN"
+  },
+  {
+    "email": "dr.house@hospital.com",
+    "password": "$2a$10$placeholderHashDoNotUsePlainPasswords",
+    "name": "Dr. Gregory House",
+    "role": "DOCTOR"
+  },
+  {
+    "email": "john.doe@patient.com",
+    "password": "$2a$10$placeholderHashDoNotUsePlainPasswords",
+    "name": "John Doe",
+    "role": "PATIENT"
+  }
+]
+
+
+
+

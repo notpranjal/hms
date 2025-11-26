@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Dr. Gregory House",
+    "email": "dr.house@hospital.com",
+    "phone": "+1-555-2000",
+    "specialization": "Diagnostics",
+    "qualification": "MD, Nephrology",
+    "experience": 15
+  },
+  {
+    "name": "Dr. Meredith Grey",
+    "email": "meredith.grey@hospital.com",
+    "phone": "+1-555-2001",
+    "specialization": "General Surgery",
+    "qualification": "MD, Surgery",
+    "experience": 10
+  }
+]
+
+
+
+
